@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the archived record and the accompanying article."
+title: "Q+V: low-rank adaptation of TimesFM-2.5-200M for in-situ soil-moisture forecasting"
+abstract: "Reference implementation of Q+V, a rank-4 / alpha-8 low-rank adapter on the query and value projections of all 20 transformer layers of TimesFM-2.5-200M (409,600 trainable parameters). Contains the three ISMN partition protocols, the single-run training and validation-only selection loop, the two ablation grids, and the cross-configuration comparison. The partition index, including the frozen assignment tables, is archived as a separate data record."
+type: software
+license: MIT
+repository-code: "https://github.com/supermanlyc/timesfm-qv-soilmoisture"
+version: "1.0.0"
+date-released: "2026-12-07"
+authors:
+  - family-names: "Liu"
+    given-names: "Yicong"
+    affiliation: "Guilin University of Technology"
+keywords:
+  - soil moisture
+  - time-series foundation model
+  - parameter-efficient fine-tuning
+  - LoRA
+  - TimesFM
+  - ISMN
+  - NEON
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24891283"
+    description: "Archived snapshot of this repository (concept DOI, all versions)"
+references:
+  - type: data
+    title: "Partition index — Parameter-Efficient Adaptation of a Time-Series Foundation Model for In-Situ Soil Moisture Forecasting"
+    authors:
+      - family-names: "Liu"
+        given-names: "Yicong"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.24889251"
+  - type: article
+    title: "The International Soil Moisture Network: serving Earth system science for over a decade"
+    authors:
+      - family-names: "Dorigo"
+        given-names: "W."
+    year: 2021
+    journal: "Hydrology and Earth System Sciences"
+    doi: "10.5194/hess-25-5749-2021"
+  - type: data
+    title: "Soil water content and water salinity (DP1.00094.001), release 2026"
+    authors:
+      - name: "NEON (National Ecological Observatory Network)"
+    year: 2026
+    publisher:
+      name: "NEON"

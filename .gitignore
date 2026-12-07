@@ -1,0 +1,28 @@
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Local credentials and private keys
+.env
+.env.*
+*.pem
+
+# Temporary files
+*.tmp
+
+# The raw archives are never committed: ISMN requires registration and NEON is
+# fetched separately. See SPLIT_PROTOCOL.md.
+data/external/
+
+# Model-ready arrays hold observed values and are rebuilt locally.
+data/temporal_forward/
+data/station_safe/
+data/network_safe/
+
+# Training output: checkpoints, milestone metrics, logs.
+runs/
